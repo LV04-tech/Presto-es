@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Presto</title>
+  <!-- swiper CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  
+  <!-- google font  -->
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&family=BBH+Sans+Bogle&family=Cormorant:ital,wght@0,300..700;1,300..700&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+  
+  <!-- bootstrap css  -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <!-- css  -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  
+  
+  <!-- navbar  -->
+  <nav id="navbar" class="navbar navbar-expand-md sticky-top">
+    <div id="collapse" class="container-fluid">
+      <a class="navbar-brand" href="#">
+        <img id="logoNavbar" src="./media/movie-w.png" alt="logo del sito" class="logo">
+      </a>
+      <img id="ciak" src="./media/ciak-sky.png" class="img-fluid logo2 d-md-none" alt="immagine ciak movie" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link" aria-current="page" href="./index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./annunci.html">Annunci</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./aboutUs.html">Chi Siamo</a>
+          </li>
+        </ul> 
+        <div class="log"></div>
+      </div>
+    </div>
+  </nav>
+  <!-- navbara end  -->
+<!--   
+     
+          
+           accordion  -->
+          <div class="container">
+            
+            <div class="row my-3 mx-3">
+              <div class="col-12 col-md-3">
+                <h3>Filtra per:</h3>
+                
+                <div class="accordion sticky-top mx-3" id="accordionExample">
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne show">
+                        Categoria
+                      </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse " data-bs-parent="#accordionExample">
+                      
+                      <!-- radio button  -->
+                      
+                      <div  id="radioWrapper" class="accordion-body">
+                        <div class="form-check">
+                          <input class="form-check-input" type="radio" name="categories" id="All" checked>
+                          <label class="form-check-label" for="All">
+                            Tutte le categorie
+                          </label>
+                        </div>  
+                      </div>
+                    </div>
+                  </div>
+                  <!-- fine radio button  --> 
+                  
+                  
+                  <div class="accordion-item">
+                    
+                    <h2 class="accordion-header">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo show">
+                        Prezzo
+                      </button>
+                    </h2>
+                    
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                      <div class="accordion-body">
+                        <input id="priceInput" type="range" class="w-100" value="", min="0" max="1000">
+                        <p class="lead" id="priceValue">0</p>
+                        <!-- di default ha tre attributi : value che e settatto su 50 value ='50',cioe la meta,la meta di cosa - del min=0 max=100 -->
+                      </div>
+                    </div>
+                  </div>
+                  <div class="accordion-item">
+                    <h2 class="accordion-header">
+                      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree show">
+                        Parola
+                      </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample show">
+                      <div class="accordion-body">
+                        <input id="wordInput" type="text">
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!-- card  -->
+              </div>
+
+             <div id="card-wrapper" class="col-12 col-md-9 d-flex justify-content-around flex-wrap">
+              <!-- <div class="card-custom">
+                <p class="h3">Nome</p>
+                <p class="h4">Categoria</p>
+                <p class="lead">Prezzo</p> -->
+              </div>
+            </div>
+            <!-- fine card  -->
+            </div> 
+          </div>
+          
+        </div>
+      </header>
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      
+      <!-- CDN js -->
+      <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+      <!-- fontawesome -->
+      <script src="https://kit.fontawesome.com/1f6080f182.js" crossorigin="anonymous"></script>
+      <!-- bootstrap js  -->
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+      <!-- main js  -->
+      <script src="./annunci.js"></script>
+    </body>
+    </html>
